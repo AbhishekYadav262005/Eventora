@@ -1,4 +1,4 @@
-import { AnimatedCounter } from './MotionPrimitives';
+import { AnimatedCounter } from './motionPrimitives';
 
 export default function StatCard({
   label,
